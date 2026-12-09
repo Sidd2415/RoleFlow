@@ -1,0 +1,17 @@
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Local Python runtime and database files
+backend/venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/roleflow.db
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+.neon
+node_modules/
